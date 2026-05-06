@@ -1,0 +1,502 @@
+/* ============================================
+   TABLET STYLES (768px and below)
+   ============================================ */
+
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    .header {
+        padding: 20px 15px;
+        margin-bottom: 20px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .tagline {
+        font-size: 13px;
+    }
+
+    .main-content {
+        gap: 20px;
+    }
+
+    .input-section,
+    .search-section,
+    .task-list-section {
+        padding: 15px;
+    }
+
+    .input-group {
+        flex-direction: column;
+    }
+
+    .task-input {
+        width: 100%;
+    }
+
+    .btn {
+        padding: 10px 18px;
+        font-size: 13px;
+    }
+
+    .task-options {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-section {
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+        gap: 12px;
+    }
+
+    .stat-card {
+        padding: 15px;
+    }
+
+    .stat-number {
+        font-size: 28px;
+    }
+
+    .stat-label {
+        font-size: 11px;
+    }
+
+    .filter-group {
+        gap: 8px;
+    }
+
+    .filter-btn {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+
+    .list-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .list-actions {
+        width: 100%;
+    }
+
+    .list-actions .btn {
+        flex: 1;
+    }
+
+    .task-item {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .task-title {
+        font-size: 15px;
+    }
+
+    .task-description {
+        font-size: 12px;
+    }
+
+    .task-meta {
+        font-size: 11px;
+    }
+
+    .task-actions {
+        gap: 6px;
+    }
+
+    .task-btn {
+        width: 28px;
+        height: 28px;
+        font-size: 14px;
+    }
+
+    .modal-content {
+        padding: 20px;
+        width: 95%;
+    }
+
+    .modal-content h2 {
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+
+    .modal-actions {
+        flex-direction: column-reverse;
+    }
+
+    .modal-actions .btn {
+        width: 100%;
+    }
+}
+
+/* ============================================
+   MOBILE STYLES (480px and below)
+   ============================================ */
+
+@media (max-width: 480px) {
+    .container {
+        padding: 10px;
+    }
+
+    .header {
+        padding: 15px 10px;
+        margin-bottom: 15px;
+        border-radius: 8px;
+    }
+
+    .header-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        margin-bottom: 8px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .header-controls {
+        align-self: flex-end;
+    }
+
+    .btn-theme {
+        width: 36px;
+        height: 36px;
+        font-size: 18px;
+    }
+
+    .tagline {
+        font-size: 12px;
+    }
+
+    .main-content {
+        gap: 15px;
+    }
+
+    .input-section,
+    .search-section,
+    .task-list-section {
+        padding: 12px;
+        border-radius: 8px;
+    }
+
+    .input-group {
+        gap: 8px;
+        margin-bottom: 12px;
+    }
+
+    .task-input {
+        padding: 10px 12px;
+        font-size: 15px; /* Prevents zoom on iOS */
+    }
+
+    .btn {
+        padding: 10px 14px;
+        font-size: 12px;
+    }
+
+    .btn-primary {
+        width: 100%;
+    }
+
+    .task-options {
+        gap: 10px;
+    }
+
+    .option-group {
+        gap: 4px;
+    }
+
+    .option-label {
+        font-size: 11px;
+    }
+
+    .priority-select,
+    .category-select,
+    .date-input {
+        padding: 8px 10px;
+        font-size: 13px;
+    }
+
+    .stats-section {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .stat-card {
+        padding: 12px;
+    }
+
+    .stat-number {
+        font-size: 24px;
+    }
+
+    .stat-label {
+        font-size: 10px;
+    }
+
+    .search-input {
+        padding: 10px 12px;
+        font-size: 15px;
+    }
+
+    .filter-group {
+        gap: 6px;
+        justify-content: space-between;
+    }
+
+    .filter-btn {
+        padding: 6px 10px;
+        font-size: 11px;
+        flex: 1;
+    }
+
+    .list-header {
+        padding-bottom: 10px;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .list-header h2 {
+        font-size: 18px;
+        width: 100%;
+        order: -1;
+    }
+
+    .list-actions {
+        width: 100%;
+        gap: 8px;
+    }
+
+    .list-actions .btn {
+        flex: 1;
+        padding: 8px 10px;
+        font-size: 11px;
+    }
+
+    .task-list {
+        gap: 10px;
+    }
+
+    .task-item {
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .task-checkbox {
+        width: 18px;
+        height: 18px;
+    }
+
+    .task-title {
+        font-size: 14px;
+        margin-bottom: 3px;
+    }
+
+    .task-description {
+        font-size: 12px;
+        margin-bottom: 6px;
+    }
+
+    .task-meta {
+        font-size: 10px;
+        gap: 6px;
+    }
+
+    .task-badge {
+        padding: 2px 6px;
+        font-size: 10px;
+    }
+
+    .task-actions {
+        gap: 4px;
+    }
+
+    .task-btn {
+        width: 24px;
+        height: 24px;
+        font-size: 12px;
+    }
+
+    .empty-state {
+        padding: 30px 15px;
+        font-size: 14px;
+    }
+
+    .modal-content {
+        padding: 18px;
+        border-radius: 8px;
+    }
+
+    .modal-content h2 {
+        font-size: 18px;
+        margin-bottom: 12px;
+    }
+
+    .modal-content p {
+        margin-bottom: 15px;
+        font-size: 14px;
+    }
+
+    .edit-form {
+        gap: 12px;
+        margin-bottom: 15px;
+    }
+
+    .description-input {
+        padding: 10px;
+        font-size: 13px;
+        min-height: 70px;
+    }
+
+    .modal-actions {
+        gap: 8px;
+    }
+
+    .modal-actions .btn {
+        flex: 1;
+        padding: 10px;
+        font-size: 13px;
+    }
+}
+
+/* ============================================
+   SMALL MOBILE STYLES (360px and below)
+   ============================================ */
+
+@media (max-width: 360px) {
+    .container {
+        padding: 8px;
+    }
+
+    .header {
+        padding: 12px 8px;
+        margin-bottom: 12px;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .btn-theme {
+        width: 32px;
+        height: 32px;
+        font-size: 16px;
+    }
+
+    .input-section,
+    .search-section,
+    .task-list-section {
+        padding: 10px;
+    }
+
+    .task-input {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .btn {
+        padding: 9px 12px;
+        font-size: 11px;
+    }
+
+    .stats-section {
+        gap: 8px;
+    }
+
+    .stat-card {
+        padding: 10px;
+    }
+
+    .stat-number {
+        font-size: 20px;
+    }
+
+    .stat-label {
+        font-size: 9px;
+    }
+
+    .filter-btn {
+        padding: 4px 8px;
+        font-size: 10px;
+    }
+
+    .task-item {
+        padding: 8px;
+        gap: 6px;
+    }
+
+    .task-title {
+        font-size: 13px;
+    }
+
+    .task-description {
+        font-size: 11px;
+    }
+
+    .task-meta {
+        font-size: 9px;
+    }
+
+    .task-btn {
+        width: 22px;
+        height: 22px;
+        font-size: 11px;
+    }
+}
+
+/* ============================================
+   LANDSCAPE MOBILE
+   ============================================ */
+
+@media (max-height: 600px) and (orientation: landscape) {
+    .container {
+        padding: 10px;
+    }
+
+    .header {
+        padding: 12px 15px;
+        margin-bottom: 15px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .stats-section {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+    }
+
+    .stat-card {
+        padding: 10px;
+    }
+
+    .stat-number {
+        font-size: 20px;
+    }
+}
+
+/* ============================================
+   PRINT STYLES
+   ============================================ */
+
+@media print {
+    .header-controls,
+    .input-section,
+    .search-section,
+    .list-actions {
+        display: none;
+    }
+
+    .task-item {
+        page-break-inside: avoid;
+    }
+
+    body {
+        background: white;
+        color: black;
+    }
+}

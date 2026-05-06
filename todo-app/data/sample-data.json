@@ -1,0 +1,97 @@
+{
+  "metadata": {
+    "exported": "2025-05-06T10:00:00Z",
+    "version": "1.0",
+    "count": 8
+  },
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Buy groceries",
+      "description": "Milk, eggs, bread, vegetables",
+      "completed": false,
+      "priority": "high",
+      "category": "shopping",
+      "dueDate": "2025-05-10",
+      "createdAt": "2025-05-06T10:00:00Z",
+      "updatedAt": "2025-05-06T10:00:00Z"
+    },
+    {
+      "id": "2",
+      "title": "Complete project report",
+      "description": "Finish Q2 report and send to manager",
+      "completed": false,
+      "priority": "high",
+      "category": "work",
+      "dueDate": "2025-05-08",
+      "createdAt": "2025-05-06T10:00:00Z",
+      "updatedAt": "2025-05-06T10:00:00Z"
+    },
+    {
+      "id": "3",
+      "title": "Gym session",
+      "description": "30 minutes cardio + strength training",
+      "completed": true,
+      "priority": "medium",
+      "category": "health",
+      "dueDate": "2025-05-06",
+      "createdAt": "2025-05-06T10:00:00Z",
+      "updatedAt": "2025-05-06T10:00:00Z"
+    },
+    {
+      "id": "4",
+      "title": "Call dentist",
+      "description": "Schedule appointment for next month",
+      "completed": false,
+      "priority": "medium",
+      "category": "health",
+      "dueDate": "2025-05-07",
+      "createdAt": "2025-05-06T10:00:00Z",
+      "updatedAt": "2025-05-06T10:00:00Z"
+    },
+    {
+      "id": "5",
+      "title": "Read book chapter",
+      "description": "Chapter 5-7 of 'Clean Code'",
+      "completed": false,
+      "priority": "low",
+      "category": "personal",
+      "dueDate": "",
+      "createdAt": "2025-05-06T10:00:00Z",
+      "updatedAt": "2025-05-06T10:00:00Z"
+    },
+    {
+      "id": "6",
+      "title": "Pay bills",
+      "description": "Electricity, internet, phone",
+      "completed": false,
+      "priority": "high",
+      "category": "personal",
+      "dueDate": "2025-05-15",
+      "createdAt": "2025-05-06T10:00:00Z",
+      "updatedAt": "2025-05-06T10:00:00Z"
+    },
+    {
+      "id": "7",
+      "title": "Email client proposal",
+      "description": "Send updated proposal with new pricing",
+      "completed": true,
+      "priority": "high",
+      "category": "work",
+      "dueDate": "2025-05-05",
+      "createdAt": "2025-05-06T10:00:00Z",
+      "updatedAt": "2025-05-06T10:00:00Z"
+    },
+    {
+      "id": "8",
+      "title": "Plan weekend trip",
+      "description": "Book hotel and research attractions",
+      "completed": false,
+      "priority": "low",
+      "category": "personal",
+      "dueDate": "2025-05-20",
+      "createdAt": "2025-05-06T10:00:00Z",
+      "updatedAt": "2025-05-06T10:00:00Z"
+    }
+  ]
+}
